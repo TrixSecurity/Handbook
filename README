@@ -1,0 +1,163 @@
+════════════════════════════════════════════
+🛡️  TrixSecurity Bot – Command Handbook 🛡️
+════════════════════════════════════════════
+
+💠 Prefix: $
+💠 Bot Description: Advanced moderation & security bot with Anti-Nuke and Anti-Traitor systems, plus fun and utility commands.
+
+────────────────────────────────────────────
+🔥 1. General Commands
+────────────────────────────────────────────
+
+🎯 $ping
+  - Usage: $ping
+  - Description: Tests bot latency. Replies with latency & API ping.
+
+🎯 $avatar
+  - Usage: $avatar [@user]
+  - Description: Shows the avatar of the mentioned user or yourself.
+
+🎯 $userinfo
+  - Usage: $userinfo [@user]
+  - Description: Shows user information: ID, account creation, server join date, avatar.
+
+🎯 $8ball
+  - Usage: $8ball [question]
+  - Description: Answers a question randomly (Yes, No, Maybe, etc.).
+
+🎯 $coinflip
+  - Usage: $coinflip
+  - Description: Flips a coin. Heads or Tails.
+
+🎯 $dice
+  - Usage: $dice [sides]
+  - Description: Rolls a dice. Default is 6 sides.
+
+🎯 $rps
+  - Usage: $rps <rock|paper|scissors>
+  - Description: Play Rock-Paper-Scissors against the bot.
+
+🎯 $choose
+  - Usage: $choose option1, option2, option3,...
+  - Description: Picks randomly between options (comma-separated).
+
+🛠️ Moderation Commands:
+
+⚠️ Permissions required: Administrator / Moderate Members
+
+🎯 $verify
+  - Gives the “Applicant” role to yourself.
+
+🎯 $announce
+  - Usage: $announce <message>
+  - Description: Sends announcement embed. Admin only.
+
+🎯 $warn
+  - Usage: $warn @user <reason>
+  - Description: Sends a warning to user via DM. Admin only.
+
+🎯 $kick
+  - Usage: $kick @user <reason>
+  - Description: Kicks a user. DM sent. Admin only.
+
+🎯 $ban
+  - Usage: $ban @user <reason>
+  - Description: Bans a user. DM sent. Admin only.
+
+🎯 $unban
+  - Usage: $unban <userID>
+  - Description: Unbans a user. Admin only.
+
+🎯 $mute
+  - Usage: $mute @user <reason>
+  - Description: Mutes user (adds Muted role). Moderate Members only.
+
+🎯 $unmute
+  - Usage: $unmute @user
+  - Description: Unmutes user (removes Muted role). Moderate Members only.
+
+🎯 $timeout
+  - Usage: $timeout @user <minutes> <reason>
+  - Description: Times out a user. Moderate Members only.
+
+🎯 $untimeout
+  - Usage: $untimeout @user
+  - Description: Removes timeout from user. Moderate Members only.
+
+────────────────────────────────────────────
+🛡️ 2. Setup Suggestions for Maximum Security
+────────────────────────────────────────────
+
+💡 Initial Setup Recommendations:
+  1. When the bot first joins your server:
+     - Assign the bot the highest possible role to ensure full functionality.
+     - Turn on $restore system: `$restore on`
+     - Turn on $traitor system: `$traitor on`
+     - Optionally, enable automod features to prevent mass ping, token grab, or webhook abuse.
+     - This ensures your server is immediately protected against nukes or malicious staff activity.
+
+💡 Server Editing / Maintenance:
+  - If you need to make major edits to roles, channels, or permissions:
+     - Temporarily disable the protection systems:
+       `$restore off` 
+       `$traitor off`
+     - After editing, turn them back on to restore full protection:
+       `$restore on`
+       `$traitor on`
+  - This prevents accidental triggers or timeouts during legitimate changes.
+
+💡 Daily / Nighttime Security:
+  - Before leaving your server or going offline:
+     - Ensure $restore and $traitor systems are ON.
+     - This guarantees your server remains fully protected even while you are away.
+
+────────────────────────────────────────────
+🛡️ 3. Security & Anti-Nuke Commands
+────────────────────────────────────────────
+⚠️ Permissions required: Server Owner Only
+
+🎯 $antinuke
+  - Confirms Anti-Nuke system is active.
+
+🎯 $restore  [⚡ HIGH PROTECTION LEVEL]
+  - Usage: `$restore <on|off>`
+  - Description: Toggles restore system (channels & roles) on or off.
+  - HIGH / INSANE PROTECTION:
+      • Automatically backs up all channels & roles.
+      • Can instantly restore deleted channels, roles, or category structures.
+      • Owner only toggle ensures no one else can disable protection.
+
+🎯 $traitor  [⚡ HIGH PROTECTION LEVEL]
+  - Usage: `$traitor <on|off>`
+  - Description: Toggles Anti-Traitor system.
+  - HIGH / INSANE PROTECTION:
+      • Detects anyone giving themselves or others dangerous permissions (Admin/Op).
+      • Instantly strips all roles and applies max timeout (24h).
+      • DM sent to server owner with two choices:
+          Accept = Restore original roles & remove timeout
+          Reject = Ban the traitor permanently
+      • Only server owner can approve or reject actions.
+      • Prevents rogue staff members from damaging the server or bypassing permissions.
+
+💡 Anti-Nuke monitors:
+  - Channel create/delete
+  - Role create/delete/update
+  - Ban/Kick actions
+  - Webhook create/delete
+  - Mass ping protection
+  - Guild updates
+  - Anti-token grab logs
+
+────────────────────────────────────────────
+📝 4. Notes & Guidelines
+────────────────────────────────────────────
+
+✅ Only server owner can toggle $restore and $traitor.
+✅ HIGH protection systems are fully automatic and cannot be bypassed by regular members.
+✅ Fun commands are free to use by anyone.
+✅ Mute, Kick, Ban, Timeout commands DM users automatically.
+✅ Anti-Traitor prevents users from escalating permissions or leaving suspiciously.
+✅ Saved channel/role data is used by restore system for rebuilding deleted structures.
+✅ Always follow the suggested setup for maximum protection.
+✅ THIS BOT IS STILL ON BETA TEST AND STILL IN CREATION, ANY ISSUE OR BUG DM Trixknes. 
+
